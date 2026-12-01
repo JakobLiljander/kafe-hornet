@@ -27,7 +27,7 @@ footer {
   padding: 24px;
 }
 section {
-  margin: bottom 48px;
+  margin-bottom: 48px;
 }
 h1,
 h2,
@@ -36,4 +36,83 @@ h3 {
 }
 p {
   margin-bottom: 16px;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.favorites {
+  display: flex;
+  gap: 24px;
+}
+
+.favorites article {
+  flex: 1;
+  min-width: 0;
+}
+/* Mobilanpassning */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+footer section {
+  flex: 1;
+  min-width: 180px;
+  margin-bottom: 0;
+}
+
+footer > p {
+  width: 100%;
+}
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.hero-text {
+  flex: 1;
+}
+
+.hero > div:last-child {
+  flex: 1;
+}
+@media (max-width: 699px) {
+  .favorites {
+    flex-direction: column;
+  }
+
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  footer {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  footer section {
+    width: 100%;
+    flex: none;
+  }
+
+  .hero {
+    flex-direction: column;
+    align-items: stretch;
+  }
 }
