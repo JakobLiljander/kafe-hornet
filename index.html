@@ -11,8 +11,15 @@
     <!-- Sidhuvud och navigation -->
     <header>
       <p>Kafé Hörnet</p>
-
-      <nav>
+      <button
+        type="button"
+        class="menu-toggle"
+        aria-expanded="false"
+        aria-controls="main-nav"
+      >
+        Meny ☰
+      </button>
+      <nav id="main-nav">
         <a href="index.html" aria-current="page">Start</a>
         <a href="menu.html">Meny</a>
         <a href="booking.html">Boka bord</a>
@@ -117,5 +124,6 @@
 
       <p>© Kafé Hörnet 2026</p>
     </footer>
+    <script src="script.js"></script>
   </body>
 </html>

@@ -116,3 +116,21 @@ footer > p {
     align-items: stretch;
   }
 }
+/* Menyknappen visas inte på dator */
+.menu-toggle {
+  display: none;
+}
+
+@media (max-width: 699px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  #main-nav {
+    display: none;
+  }
+
+  #main-nav.is-open {
+    display: flex;
+  }
+}

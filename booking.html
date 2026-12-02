@@ -9,8 +9,16 @@
   <body>
     <header>
       <p>Kafé Hörnet</p>
+      <button
+        type="button"
+        class="menu-toggle"
+        aria-expanded="false"
+        aria-controls="main-nav"
+      >
+        Meny ☰
+      </button>
 
-      <nav>
+      <nav id="main-nav">
         <a href="index.html">Start</a>
         <a href="menu.html">Meny</a>
         <a href="booking.html" aria-current="page">Boka bord</a>
@@ -79,5 +87,6 @@
 
       <p>© Kafé Hörnet 2026</p>
     </footer>
+    <script src="script.js"></script>
   </body>
 </html>
