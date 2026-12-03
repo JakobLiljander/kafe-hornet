@@ -134,3 +134,28 @@ footer > p {
     display: flex;
   }
 }
+/* Felmeddelanden i bokningsformuläret */
+.input-error {
+  border: 2px solid #c0392b;
+}
+
+.error-message {
+  color: #e52813;
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+/* Bekräftelse efter bokning */
+#booking-confirmation {
+  background-color: #e4f0e2;
+  color: #2b2118;
+  border: 2px solid #5e7f5a;
+  border-radius: 12px;
+  padding: 24px;
+  margin: 24px 0;
+}
+
+/* Dölj element som JavaScript har gömt */
+[hidden] {
+  display: none !important;
+}
